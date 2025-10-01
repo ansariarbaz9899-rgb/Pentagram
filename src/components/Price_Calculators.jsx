@@ -26,7 +26,7 @@ export default function Price_Calculators() {
 
   return (
     <div className="w-full ">
-      <div className="bg-[#fff0f3]  p-6 sm:p-8 shadow-md">
+      <div className="bg-[#fff0f3]  p-6 sm:p-8 ">
         {/* Header */}
         <div className="flex items-start justify-between mb-6">
           <div>
@@ -53,9 +53,9 @@ export default function Price_Calculators() {
                     <button
                       key={opt}
                       onClick={() => toggle("homeSize", opt)}
-                      className={`text-sm px-3 py-1 rounded-full border ${
+                      className={`text-sm px-3 py-1 rounded-xl border ${
                         selected.homeSize === opt
-                          ? "bg-pink-600 text-white border-transparent"
+                          ? "bg-[#ff80a0] text-white border-transparent"
                           : "bg-white text-gray-600 border-pink-100"
                       } transition`}
                     >
@@ -74,9 +74,9 @@ export default function Price_Calculators() {
                     <button
                       key={opt}
                       onClick={() => toggle("kitchenType", opt)}
-                      className={`text-sm px-3 py-1 rounded-full border ${
+                      className={`text-sm px-3 py-1 rounded-xl border ${
                         selected.kitchenType === opt
-                          ? "bg-pink-600 text-white border-transparent"
+                          ? "bg-[#ff80a0] text-white border-transparent"
                           : "bg-white text-gray-600 border-pink-100"
                       } transition`}
                     >
@@ -97,9 +97,9 @@ export default function Price_Calculators() {
                     <button
                       key={opt}
                       onClick={() => toggle("scope", opt)}
-                      className={`text-sm px-3 py-1 rounded-full border ${
+                      className={`text-sm px-3 py-1 rounded-xl border ${
                         selected.scope === opt
-                          ? "bg-pink-600 text-white border-transparent"
+                          ? "bg-[#ff80a0]  text-white border-transparent"
                           : "bg-white text-gray-600 border-pink-100"
                       } transition`}
                     >
@@ -118,9 +118,9 @@ export default function Price_Calculators() {
                     <button
                       key={opt}
                       onClick={() => toggle("shutter", opt)}
-                      className={`text-sm px-3 py-1 rounded-full border ${
+                      className={`text-sm px-3 py-1 rounded-xl border ${
                         selected.shutter === opt
-                          ? "bg-pink-600 text-white border-transparent"
+                          ? "bg-[#ff80a0]  text-white border-transparent"
                           : "bg-white text-gray-600 border-pink-100"
                       } transition`}
                     >
@@ -139,9 +139,9 @@ export default function Price_Calculators() {
                     <button
                       key={opt}
                       onClick={() => toggle("finish", opt)}
-                      className={`text-sm px-3 py-1 rounded-full border ${
+                      className={`text-sm px-3 py-1 rounded-xl border ${
                         selected.finish === opt
-                          ? "bg-pink-600 text-white border-transparent"
+                          ? "bg-[#ff80a0]    text-white border-transparent"
                           : "bg-white text-gray-600 border-pink-100"
                       } transition`}
                     >
@@ -162,7 +162,7 @@ export default function Price_Calculators() {
                 <p className="text-xs text-gray-500 mt-1">Taxes extra. Site visit recommended.</p>
               </div>
 
-              <button className="w-full inline-flex justify-center items-center px-3 py-2 rounded-md bg-pink-500 text-white font-medium hover:bg-pink-600 transition">
+              <button className="w-full inline-flex justify-center items-center px-3 py-2 rounded-md  bg-[#ff80a0]  text-white font-medium hover:bg-pink-600  transition">
                 Get Detailed Quote
               </button>
             </div>

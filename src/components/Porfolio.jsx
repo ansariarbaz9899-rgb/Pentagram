@@ -50,7 +50,7 @@ export default function Portfolio() {
           {projects.map((project, index) => (
             <div
               key={index}
-              className="bg-white rounded-xl shadow-sm overflow-hidden hover:shadow-md transition cursor-pointer w-full"
+              className="bg-white rounded-xl shadow-sm overflow-hidden hover:shadow-md transition cursor-pointer w-full hover:scale-105 hover:shadow-2xl transition-transform"
             >
               <img
                 src={project.image}

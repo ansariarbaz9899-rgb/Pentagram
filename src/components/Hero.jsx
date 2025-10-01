@@ -13,10 +13,10 @@ const Hero = () => {
     <div className="text-center space-y-4">
   
   <div className="flex justify-left gap-3">
-    <button className="px-4 py-2 rounded-xl bg-[#ff80a0] text-black font-medium hover:bg-gray-300 transition">
+    <button className="px-4 py-2 rounded-xl bg-[#ff80a0] text-black font-medium hover:bg-gray-300  transition">
       Book a Free Consultation
     </button>
-    <button className="px-4 py-2 rounded-xl bg-[#fff0f3] text-gray-800 font-medium hover:bg-gray-300 transition">
+    <button className="px-4 py-2 rounded-xl bg-[#fff0f3] text-gray-800 font-medium  transition">
       Explore Projects
     </button>
   </div>

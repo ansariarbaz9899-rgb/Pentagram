@@ -9,19 +9,19 @@ const Navbar = ({ scrollToHowItWorks }) => {
     <li>
             <button
               onClick={scrollToHowItWorks}
-              className="text-black hover:text-blue-500 px-3  rounded transition"
+              className="text-black hover:bg-[#fff0f3] px-3  rounded transition"
             >
               How It Works
             </button>
           </li>
     <li>
-      <a href="#" className="text-black hover:text-blue-500 px-3 py-2 rounded transition">Design Ideas</a>
+      <a href="#" className="text-black hover:bg-[#fff0f3] px-3 py-2 rounded transition">Design Ideas</a>
     </li>
     <li>
-      <a href="#" className="text-black hover:text-blue-500 px-3 py-2 rounded transition">Services</a>
+      <a href="#" className="text-black hover:bg-[#fff0f3] px-3 py-2 rounded transition">Services</a>
     </li>
     <li>
-      <a href="#" className="text-black hover:text-blue-500 px-3 py-2 rounded transition">Projects</a>
+      <a href="#" className="text-black  px-3 py-2 rounded transition hover:bg-[#fff0f3]">Projects</a>
     </li>
     <li>
       <a href="#" className="bg-[#ffe9f0] text-black px-3 py-2 rounded-md  border-gray-100">About Us</a>

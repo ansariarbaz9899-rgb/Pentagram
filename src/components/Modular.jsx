@@ -30,30 +30,40 @@ export default function Modular() {
   ];
 
   return (
-    <div className="  full max-w-5xl mt-17 ml-23">
-      <h2 className="text-2xl font-semibold  text-gray-800">The Modular Journey</h2>
-      <p className="text-gray-500  mb-6">Track your project from concept to handover</p>
+    <div className="max-w-7xl mx-auto py-10 px-6  ">
+      {/* Left-aligned heading section */}
+      <div className="mb-8">
+        <h2 className="text-3xl font-bold text-gray-800 mb-2">
+          The Modular Journey
+        </h2>
+        <p className="text-gray-500">
+          Track your project from concept to handover
+        </p>
+      </div>
 
-      <div className="grid grid-cols-1  md:grid-cols-4 gap-6">
+      {/* Cards Section */}
+      <div className="flex flex-col md:flex-row justify-between items-stretch gap-6">
         {steps.map((step, index) => (
           <div
             key={index}
-            className="bg-white rounded-2xl border shadow-sm p-4 flex flex-col space-y-3"
+            className="flex-1 bg-white rounded-2xl border shadow-sm p-6 flex flex-col justify-between hover:shadow-md transition-shadow"
           >
-            <div className="flex items-center gap-2">
+            <div className="flex items-center gap-2 mb-3">
               {step.icon}
               <h3 className="text-lg font-medium">{step.title}</h3>
             </div>
-             {/* Progress Bar */}
-            <div className="h-1 w-full bg-gray-100 rounded-full">
+
+            {/* Progress Bar */}
+            <div className="h-1 w-full bg-gray-100 rounded-full mb-3">
               <div
                 className="h-1 bg-[#f7dae0] rounded-full transition-all duration-700"
                 style={{ width: `${step.progress}%` }}
               ></div>
             </div>
-            <p className="text-sm font-semibold text-black">{step.description}</p>
 
-           
+            <p className="text-sm font-semibold text-black">
+              {step.description}
+            </p>
           </div>
         ))}
       </div>
