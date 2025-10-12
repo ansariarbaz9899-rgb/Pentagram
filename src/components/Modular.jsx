@@ -30,7 +30,7 @@ export default function Modular() {
   ];
 
   return (
-    <div className=" max-w-6xl mt-17 ml-23">
+<div className="max-w-6xl mx-auto mt-16 px-6 text-center md:text-left md:mx-0 md:ml-24">
       <h2 className="text-2xl font-semibold  text-gray-800">The Modular Journey</h2>
       <p className="text-gray-500  mb-6">Track your project from concept to handover</p>
 

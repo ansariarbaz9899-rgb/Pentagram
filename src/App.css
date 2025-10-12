@@ -23,7 +23,7 @@
 .animate-marquee {
   display: flex;
   width: max-content;
-  animation: marquee 5s linear infinite; /* speed = 5s per 4-banner set */
+  animation: marquee 9s linear infinite; /* speed = 5s per 4-banner set */
 }
 
 
