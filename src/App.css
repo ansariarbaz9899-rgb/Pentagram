@@ -11,19 +11,19 @@
   scroll-behavior: smooth;
 }
 
-@keyframes marquee-continuous {
+@keyframes marquee {
   0% {
     transform: translateX(0);
   }
   100% {
-    transform: translateX(-100%); /* scroll full duplicated width */
+    transform: translateX(-25%); /* scrolls 1 set of 4 banners only */
   }
 }
 
-.animate-marquee-continuous {
+.animate-marquee {
   display: flex;
   width: max-content;
-  animation: marquee-continuous 15s linear infinite; /* adjust 15s → faster or slower */
+  animation: marquee 5s linear infinite; /* speed = 5s per 4-banner set */
 }
 
 
